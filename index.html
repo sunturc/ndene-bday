@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Happy birthday</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap">
+
+<!-- my card :) -->
+<style>
+  body {
+    color-scheme: light;
+    background-color: #fff2a8;
+    color: #333333;
+    font-family: "Comic Sans MS", "Comic Neue", cursive;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;
+    margin: 0;
+    padding: 16px;
+  }
+
+  .page {
+    box-sizing: border-box;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border: 8px ridge #ffc83d;
+  }
+
+  h1 {
+    color: #d6304f;
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 10px 0;
+  }
+
+  h2 {
+    color: #1f5fbf;
+    font-size: 20px;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+  }
+
+  img { max-width: 100%; height: auto; }
+
+  /* light blue so you can see the white bunny */
+  #front { background-color: #bfe6ff; }
+
+  /* smaller on phones so all the E's fit */
+  .name { font-size: min(20px, 4.4vw); }
+
+  .letter { text-align: left; }
+
+  .sign { text-align: right; }
+
+  .small { font-size: 14px; }
+
+  button {
+    font-family: inherit;
+    font-size: 18px;
+    color: black;
+    background-color: #dddddd;
+    border: 3px outset #eeeeee;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+
+  button:active { border-style: inset; }
+
+  /* only one page shows at a time */
+  #inside, #back { display: none; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: the front -->
+<div class="page" id="front">
+  <h1>Happy Birthday!!</h1>
+  <img src="sun.webp" alt="a smiling sun" width="260" height="260">
+  <br>
+  <img src="bunny.webp" alt="a white bunny" width="113" height="140">
+  <hr>
+  <p>You have 1 new card.</p>
+  <button onclick="show('inside')">Click here to open</button>
+</div>
+
+<!-- PAGE 2: the letter -->
+<div class="page" id="inside">
+  <img src="party.webp" alt="HBD! a birthday party with a cake that says 32, a pizza, Jenyo the orange cat with a halo and angel wings, Vawes the white bunny with one blue eye and one red eye, her FFXIV character, Quanxi, Koana, Takeshiba, Aomi, Dancing Green and Gregor" width="500" height="650">
+
+  <h2>WOOOOOOOHOOOOOOOO HAPPY BIRTHDAY 31/12 31/12 31/12</h2>
+  <h1>HAPPY BIRTHDAY</h1>
+  <h2 class="name">NDENEEEEEEEEEEEEEEEEEEE</h2>
+  <hr>
+
+  <div class="letter">
+    <p>Another year to celebrate! Thank you for making it this far. You didn't credit yourself enough, so i will say it: it took enormous mental effort to keep your life together despite the hardship. Happy birthday, you deserve the best luck, best meat, best weather, and best everything on this special day. I can see you're trying your best to look happy and be a better person this year, i hope it pays well. Thank you for trusting me once again with your mental pain, i hope the medications will be your first step to a healthy mind. Just call me again if you need a company for medical checkup..</p>
+
+    <p>Happy birthday my bestest friend. Despite everything, you are still a very important person i wanna grow old with and be happy together.</p>
+
+    <p>Wish u all the best, this year and every year after!!</p>
+
+    <p class="sign">O</p>
+  </div>
+
+  <hr>
+  <button onclick="show('front')">Close</button>
+  <button onclick="show('back')">Back of the card</button>
+</div>
+
+<!-- PAGE 3: the back -->
+<div class="page" id="back">
+  <img src="sun.webp" alt="a smiling sun" width="120" height="120">
+  <p>Made with love by O</p>
+  <hr>
+  <p class="small">Koana, Dancing Green and FINAL FANTASY XIV &copy; SQUARE ENIX<br>
+  Takeshiba and Aomi &copy; adelta<br>
+  Gregor &copy; ProjectMoon<br>
+  Quanxi &copy; Tatsuki Fujimoto / Mixgreen, MAPPA<br>
+  A personal, non-commercial card</p>
+  <button onclick="show('inside')">Go back</button>
+</div>
+
+<script>
+  // hide every page, then show the one we want
+  function show(name) {
+    document.getElementById("front").style.display = "none";
+    document.getElementById("inside").style.display = "none";
+    document.getElementById("back").style.display = "none";
+    document.getElementById(name).style.display = "block";
+    window.scrollTo(0, 0);
+  }
+</script>
+
+</body>
+</html>
